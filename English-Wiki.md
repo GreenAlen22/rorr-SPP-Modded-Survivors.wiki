@@ -1,0 +1,573 @@
+What a skill level gives to survivors from other mods with SPP: Modded Survivors, an addon for [Skills++](https://thunderstore.io/c/risk-of-rain-returns/p/GreenAlen22/SkillPlusPlus/). Click a mod to expand it.
+Upgrades load only for the mods you have installed. Numbers read the way the game writes item stacking: the gain at level 1, then the gain per level in brackets.
+
+<details open>
+<summary><strong>Generic bonus</strong></summary>
+
+A skill without upgrades of its own gets the Skills++ generic bonus of its slot: the survivors marked "Not planned" below, and any mod not on this page.
+
+| Slot | Per level |
+|:--:|---|
+| Z - Primary | +15% (+15% per level) skill damage. |
+| X - Secondary | +10% (+10% per level) skill damage, -8% (-8% per level) cooldown. |
+| C - Utility | -10% (-10% per level) cooldown, +1 charge every 2 levels. |
+| V - Special | +10% (+10% per level) skill damage, -8% (-8% per level) cooldown. |
+
+</details>
+
+<details>
+<summary><strong>Starstorm Returns</strong> (5)</summary>
+
+[Starstorm Returns](https://thunderstore.io/c/risk-of-rain-returns/p/RobomandosLab/StarstormReturns/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Executioner | Ready - see below |
+| MULE | Ready - see below |
+| Nemesis Commando | Ready - see below |
+| Nemesis Mercenary | Ready - see below |
+| Technician | Ready - see below |
+
+Technician appears only with Starstorm Returns' Enable Unfinished Content option on.
+
+<details>
+<summary><strong>Executioner</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Service Pistol** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
+| X - Secondary | **Ion Burst** | +10% (+10% per level) chance of an extra round on a kill, +1 (+1 per level) charge. |
+| C - Utility | **Crowd Dispersion** | +0.2s (+0.2s per level) fear duration, +1 charge every 2 levels. |
+| V - Special | **Execution**<br>Ancient Scepter: Crowd Execution | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
+| V - Special | **Skullsplitter**<br>Ancient Scepter: Skullbuster | +10% (+10% per level) skill damage, +15% (+15% per level) throw range. |
+
+</details>
+
+<details>
+<summary><strong>MULE</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **INTERFERENCE REMOVAL** | +10% (+10% per level) charge speed, +15% (+15% per level) slam size. |
+| X - Secondary | **IMMOBILIZE** | +10% (+10% per level) skill damage, +1 (+1 per level) enemies snared. |
+| C - Utility | **TORQUE CALIBRATION** | +0.15s (+0.15s per level, up to 1s) invulnerability while spinning, +1 charge every 2 levels. |
+| V - Special | **FAIL-SAFE ASSISTANCE**<br>Ancient Scepter: FAIL-SAFE ASSISTANCE 2.0 | +1% (+1% per level) max health healed per drone pulse, +1s (+1s per level) drone duration. |
+
+</details>
+
+<details>
+<summary><strong>Nemesis Commando</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Blade of Cessation** | +15% (+15% per level) swing size, +10% (+10% per level) damage to wounded enemies. |
+| X - Secondary | **Single Tap** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
+| X - Secondary | **Distant Gash** | +20% (+20% per level) slash height, +10% (+10% per level) slash damage. |
+| C - Utility | **Tactical Roll** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +10% (+10% per level) Blade of Cessation damage. |
+| V - Special | **Flush Out**<br>Ancient Scepter: Cluster Bomb | +15% (+15% per level) blast radius, +10% (+10% per level) grenade damage. |
+| V - Special | **Devastator**<br>Ancient Scepter: Spanker | +15% (+15% per level) blast radius, +1 charge every 2 levels. |
+
+</details>
+
+<details>
+<summary><strong>Nemesis Mercenary</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Lacerate** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| X - Secondary | **Quick Trigger** | +10% (+10% per level) skill damage, +20% (+20% per level) shot range. |
+| C - Utility | **Blinding Slide** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **Devitalize**<br>Ancient Scepter: Absolute Devitalization | +10% (+10% per level) skill damage, +10% (+10% per level) chance to strike twice. |
+
+</details>
+
+<details>
+<summary><strong>Technician</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Fine Tune** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| Z - Primary | **Troubleshoot** | +10% (+10% per level) wrench damage, +1 (+1 per level) enemies hit per wrench. |
+| X - Secondary | **Forced Shutdown** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
+| C - Utility | **24/7 Energy** | +1s (+1s per level) effect duration, +10% (+10% per level) drink effect, +1 charge every 2 levels. |
+| V - Special | **Backup Firewall**<br>Ancient Scepter: Backup Firewall 2.0 | +15% (+15% per level) turret fire rate, +1 charge every 2 levels. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Hunter</strong> (1)</summary>
+
+[Hunter](https://thunderstore.io/c/risk-of-rain-returns/p/ANXvariable/Hunter/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Hunter | Ready - see below |
+
+<details>
+<summary><strong>Hunter</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Power Beam** | +10% (+10% per level) skill damage, +15% (+15% per level) charge speed. |
+| X - Secondary | **Missile Launcher** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
+| C - Utility | **Flash Shift** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **Morph Bomb** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
+| V - Special | **Power Bomb** | +10% (+10% per level) skill damage. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Fishmonger</strong> (1)</summary>
+
+[Fishmonger](https://thunderstore.io/c/risk-of-rain-returns/p/SmoothSpatula/Fishmonger/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Fishmonger | Ready - see below |
+
+<details>
+<summary><strong>Fishmonger</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Hook** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| X - Secondary | **Entangling Net** | +15% (+15% per level) net size, +1s (+1s per level) net duration. |
+| C - Utility | **Splash** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **Live Bait**<br>Ancient Scepter: Live Shark | +10% (+10% per level) bite damage, +15% (+15% per level) fish lifetime. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Reclaimer</strong> (1)</summary>
+
+[Reclaimer](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Reclaimer/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Reclaimer | Ready - see below |
+
+<details>
+<summary><strong>Reclaimer</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Hammer AR** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to fire twice. |
+| Z - Primary | **Prybar AR** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
+| Z - Primary | **Chisel Shotgun** | +1 (+1 per level) pellets per shot, +20% (+20% per level) shot range. |
+| X - Secondary | **Retriever Pistol** | +1 bullet per burst every 2 levels, up to 2, +1 charge every 2 levels. |
+| X - Secondary | **Plasma Blade** | +10% (+10% per level) skill damage, +25% (+25% per level, up to 100%) back-slash damage. |
+| X - Secondary | **Deathmark Grenade** | +1 (+1 per level) enemies the mark passes to on a kill, +1s (+1s per level) mark duration. |
+| C - Utility | **Orbital Assistance** | +15% (+15% per level) orbital strike radius, -8% (-8% per level) orbital strike cooldown. |
+| V - Special | **X47 Medi-Stimulant**<br>Ancient Scepter: Beta-Y97 Formula | -5% (-5% per level) cooldown, +5% (+5% per level) max health healed on use. |
+| V - Special | **G3 Adreno-Stimulant**<br>Ancient Scepter: SIGMA-T60 Formula | -5% (-5% per level) cooldown, +1s (+1s per level) effect duration. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Revenant</strong> (1)</summary>
+
+[Revenant](https://thunderstore.io/c/risk-of-rain-returns/p/LostGearProductions/Revenant/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Revenant | Ready - see below |
+
+<details>
+<summary><strong>Revenant</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Smashing Blade** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| X - Secondary | **Broken Arrow** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
+| C - Utility | **Lashing Whip** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **Corrupted Cannon**<br>Ancient Scepter: Ultima Cannon | +10% (+10% per level) orb damage, +20% (+20% per level) orb range. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Zerimp Returns</strong> (1)</summary>
+
+[Zerimp Returns](https://thunderstore.io/c/risk-of-rain-returns/p/ANXvariable/Zerimp_Returns/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Zerimp | Ready - see below |
+
+<details>
+<summary><strong>Zerimp</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Cut** | +10% (+10% per level) bubble damage, +1 bubble per shot every 2 levels, at 60% damage. |
+| X - Secondary | **Crush** | +10% (+10% per level) shot damage, +0.5s (+0.5s per level, up to 2s) stun duration. |
+| C - Utility | **Caridoid** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 (+1 per level, up to 4) bubbles fired by the flip, +1 charge every 2 levels. |
+| V - Special | **Cambrian**<br>Ancient Scepter: Diluvian | +0.5s (+0.5s per level) boost duration, +25% (+25% per level) boost radius. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Gigachad</strong> (1)</summary>
+
+[Gigachad](https://thunderstore.io/c/risk-of-rain-returns/p/GreenAlen22/Gigachad/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Gigachad | Ready - see below |
+
+<details>
+<summary><strong>Gigachad</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Stab** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to strike twice. |
+| Z - Primary | **Sparta** | +10% (+10% per level) skill damage, +15% (+15% per level) kick size. |
+| X - Secondary | **Seismic Shift** | +10% (+10% per level) skill damage, +15% (+15% per level) spike reach. |
+| X - Secondary | **Trolling** | +10% (+10% per level) Troll Face damage, +15% (+15% per level) Troll Face range. |
+| C - Utility | **A Moment** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| C - Utility | **Gigamusic** | -5% (-5% per level) cooldown, +5% (+5% per level) attack speed while the music plays. |
+| V - Special | **Star Fury**<br>Ancient Scepter: Cosmic Radiance | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| V - Special | **MeguMin**<br>Ancient Scepter: MeguMax | +10% (+10% per level) blast radius, -8% (-8% per level, up to -40%) helpless time after the blast. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>GinMod</strong> (1)</summary>
+
+[GinMod](https://thunderstore.io/c/risk-of-rain-returns/p/cginc/GinMod/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Gin | Ready - see below |
+
+<details>
+<summary><strong>Gin</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Wet Slap** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| X - Secondary | **Fling Dirt** | +10% (+10% per level) skill damage, -8% (-8% per level) cooldown. |
+| C - Utility | **Panic!** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **Cry** | +1s (+1s per level) fear duration, +15% (+15% per level) fear area. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Captain Returns</strong> (1)</summary>
+
+[Captain Returns](https://thunderstore.io/c/risk-of-rain-returns/p/CoolLoaders_Inc/CaptainReturns/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Captain | Ready - see below |
+
+This mod turns off online play for the whole modpack while it is installed.
+
+<details>
+<summary><strong>Captain</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Vulcan Shotgun** | +10% (+10% per level) skill damage, +15% (+15% per level) charge speed. |
+| X - Secondary | **Power Tazer** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
+| C - Utility | **Orbital Probe** | +10% (+10% per level) skill damage, -5% (-5% per level) cooldown, +15% (+15% per level) blast radius. |
+| V - Special | **Orbital Supply Beacon**<br>Ancient Scepter: Reserve Supply Beacons | +10% (+10% per level) skill damage, +15% (+15% per level) Healing beacon heal rate, +20% (+20% per level) Shocking beacon pulse rate, +20% (+20% per level) Resupply beacon recharge speed, +20% (+20% per level) Hacking beacon hack speed, +20% (+20% per level) Enhance beacon upgrade speed, +1 (+1 per level) Punisher beacon stacks. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Risk of Rex Returns</strong> (1)</summary>
+
+[Risk of Rex Returns](https://thunderstore.io/c/risk-of-rain-returns/p/syntaxevasion/RiskOfRexReturns/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| REX | Ready - see below |
+
+This mod turns off online play for the whole modpack while it is installed.
+
+<details>
+<summary><strong>REX</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **INJECT** | +1 syringe every 2 levels, +10% (+10% per level) syringe damage, +1s (+1s per level) armor break duration. |
+| X - Secondary | **Seed Mortar** | +10% (+10% per level) shell damage, +15% (+15% per level) blast radius. |
+| C - Utility | **DISPERSE** | +10% (+10% per level) of damage dealt as healing, +1 charge every 2 levels. |
+| V - Special | **Tangling Growth**<br>Ancient Scepter: Ravenous Growth | +10% (+10% per level) pulse damage, +15% (+15% per level) pulse radius. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Ghost Survivor</strong> (1)</summary>
+
+[Ghost Survivor](https://thunderstore.io/c/risk-of-rain-returns/p/cginc/Ghost_Survivor/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Ghost | Ready - see below |
+
+<details>
+<summary><strong>Ghost</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **GhostZ** | Cannot be leveled up. |
+| X - Secondary | **GhostX** | Cannot be leveled up. |
+| C - Utility | **GhostC** | Cannot be leveled up. |
+| V - Special | **XXXXX** | +1s (+1s per level) fear duration. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Lose Humanity</strong> (11)</summary>
+
+[Lose Humanity](https://thunderstore.io/c/risk-of-rain-returns/p/Neorit/LoseHumanity/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Macrobic Predator | Ready - see below |
+| Tardigrade | Ready - see below |
+| Lemurian | Ready - see below |
+| Elder Lemurian | Ready - see below |
+| Golem | Ready - see below |
+| Parent | Ready - see below |
+| Nautilus | Ready - see below |
+| Wisp | Ready - see below |
+| Greater Wisp | Ready - see below |
+| Archaic Wisp | Ready - see below |
+| Scavenger | Ready - see below |
+
+Six of these monsters share their ids with SmoothSpatula's Playable Monsters. With both mods installed, Lose Humanity's versions are the ones you play; Playable Monsters alone keeps the generic bonus.
+
+<details>
+<summary><strong>Macrobic Predator</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **MacrobicPredatorZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **MacrobicPredatorX** | Cannot be leveled up. |
+| C - Utility | **MacrobicPredatorC** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **MacrobicPredatorV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Tardigrade</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **TardigradeZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **TardigradeX** | Cannot be leveled up. |
+| C - Utility | **TardigradeC** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **TardigradeV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Lemurian</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **LemurianZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **LemurianX** | Cannot be leveled up. |
+| C - Utility | **LemurianC** | Cannot be leveled up. |
+| V - Special | **LemurianV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Elder Lemurian</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **ElderLemurianZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **ElderLemurianX** | Cannot be leveled up. |
+| C - Utility | **ElderLemurianC** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **ElderLemurianV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Golem</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **GolemZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **GolemX** | Cannot be leveled up. |
+| C - Utility | **GolemC** | Cannot be leveled up. |
+| V - Special | **GolemV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Parent</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **ParentZ** | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| X - Secondary | **ParentX** | Cannot be leveled up. |
+| C - Utility | **ParentC** | Cannot be leveled up. |
+| V - Special | **ParentV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Nautilus</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **NautilusZ** | +10% (+10% per level) shot damage, +20% (+20% per level) shot range. |
+| X - Secondary | **NautilusX** | Cannot be leveled up. |
+| C - Utility | **NautilusC** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| V - Special | **NautilusV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Wisp</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **WispZ** | +10% (+10% per level) shot damage, +20% (+20% per level) shot range. |
+| X - Secondary | **WispX** | Cannot be leveled up. |
+| C - Utility | **WispC** | Cannot be leveled up. |
+| V - Special | **WispV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Greater Wisp</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **GreaterWispZ** | +10% (+10% per level) shot damage, +20% (+20% per level) shot range. |
+| X - Secondary | **GreaterWispX** | Cannot be leveled up. |
+| C - Utility | **GreaterWispC** | Cannot be leveled up. |
+| V - Special | **GreaterWispV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Archaic Wisp</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **ArchaicWispZ** | +10% (+10% per level) shot damage, +20% (+20% per level) shot range. |
+| X - Secondary | **ArchaicWispX** | Cannot be leveled up. |
+| C - Utility | **ArchaicWispC** | Cannot be leveled up. |
+| V - Special | **ArchaicWispV** | Cannot be leveled up. |
+
+</details>
+
+<details>
+<summary><strong>Scavenger</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **ScavengerZ** | +10% (+10% per level) shot damage, +10% (+10% per level) chance to pierce enemies. |
+| X - Secondary | **ScavengerX** | +10% (+10% per level) attack damage, +15% (+15% per level) blast radius. |
+| C - Utility | **ScavengerC** | -8% (-8% per level) cooldown, +1 charge every 2 levels. |
+| V - Special | **ScavengerV** | Cannot be leveled up. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Sniper Stab Legacy</strong> (1)</summary>
+
+[Sniper Stab Legacy](https://thunderstore.io/c/risk-of-rain-returns/p/DigBugReal/SniperStabLegacy/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Stab (Sniper) | Ready - see below |
+
+These are skills for vanilla survivors. A slot's level stays with the slot: it upgrades whichever of its skills is equipped.
+
+<details>
+<summary><strong>Stab (Sniper)</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Stab** | +10% (+10% per level) skill damage, +20% (+20% per level) shot range, +10% (+10% per level) chance to bleed twice. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Aphelion</strong> (1)</summary>
+
+[Aphelion](https://thunderstore.io/c/risk-of-rain-returns/p/Klehrik/Aphelion/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Unload (Bandit), Stealth (Huntress), BLAST (Sniper) | Ready - see below |
+
+These are skills for vanilla survivors. A slot's level stays with the slot: it upgrades whichever of its skills is equipped.
+
+<details>
+<summary><strong>Unload (Bandit), Stealth (Huntress), BLAST (Sniper)</strong></summary>
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| X - Secondary | **Unload** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to stun, +1 charge every 2 levels. |
+| V - Special | **Stealth Hunting**<br>Ancient Scepter: Stealth Stalking | +0.5s (+0.5s per level) invisibility, +5% (+5% per level) damage while invisible. |
+| V - Special | **Spotter: BLAST**<br>Ancient Scepter: Spotter: DETONATE | +15% (+15% per level) blast radius, +10% (+10% per level) blast damage. |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>Deserter</strong> (1)</summary>
+
+[Deserter](https://thunderstore.io/c/risk-of-rain-returns/p/ricottakitten/Deserter/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Deserter | Not planned: generic bonus |
+
+Deserter is registered under the same id as Jam Man: with both installed, the game sees one survivor.
+
+</details>
+
+<details>
+<summary><strong>Jam</strong> (1)</summary>
+
+[Jam](https://thunderstore.io/c/risk-of-rain-returns/p/RoRRModdingToolkit/Jam/) on Thunderstore.
+
+| Survivor | Upgrades |
+|---|---|
+| Jam Man | Not planned: generic bonus |
+
+Jam Man is the example survivor of the RoRR Modding Toolkit.
+
+</details>
+
+---
+## Compatibility
+- Captain Returns and Risk of Rex Returns turn off online play for the whole modpack while they are installed. That is their own setting, not this addon's.
+- Metamorphosis and Carcinogenesis change your skills in the middle of a run. Skills++ keeps levels per slot, so the levels you bought move to the new skills.
