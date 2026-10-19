@@ -14,7 +14,13 @@ Upgrades load only for the mods you have installed. Numbers read the way the gam
 | Z - Primary | **Vulcan Shotgun** | +10% (+10% per level) skill damage, +15% (+15% per level) charge speed. |
 | X - Secondary | **Power Tazer** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
 | C - Utility | **Orbital Probe** | +10% (+10% per level) skill damage, -5% (-5% per level) cooldown, +15% (+15% per level) blast radius. |
-| V - Special | **Orbital Supply Beacon**<br>Ancient Scepter: Reserve Supply Beacons | +10% (+10% per level) skill damage, +15% (+15% per level) Healing beacon heal rate, +20% (+20% per level) Shocking beacon pulse rate, +20% (+20% per level) Resupply beacon recharge speed, +20% (+20% per level) Hacking beacon hack speed, +20% (+20% per level) Enhance beacon upgrade speed, +1 (+1 per level) Punisher beacon stacks. |
+| V - Special | **Orbital Supply Beacon**<br>Ancient Scepter: Reserve Supply Beacons | +10% (+10% per level) skill damage. |
+| V - Special | **Beacon: Healing** | +15% (+15% per level) Healing beacon heal rate. |
+| V - Special | **Beacon: Shocking** | +20% (+20% per level) Shocking beacon pulse rate. |
+| V - Special | **Beacon: Resupply** | +20% (+20% per level) Resupply beacon recharge speed. |
+| V - Special | **Beacon: Hacking** | +20% (+20% per level) Hacking beacon hack speed. |
+| V - Special | **Beacon: Enhance** | +20% (+20% per level) Enhance beacon upgrade speed. |
+| V - Special | **Beacon: Punisher** | +1 (+1 per level) Punisher beacon stacks. |
 
 </details>
 
