@@ -2,7 +2,30 @@ What a skill level gives to survivors from other mods with SPP: Modded Survivors
 Upgrades load only for the mods you have installed. Numbers read the way the game writes item stacking: the gain at level 1, then the gain per level in brackets.
 
 <details open>
-<summary><strong>Survivors</strong> (15)</summary>
+<summary><strong>Survivors</strong> (18)</summary>
+
+<details>
+<summary><strong>Admiral</strong></summary>
+
+[Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) on Thunderstore.
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Heavy Pistol** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to fire twice. |
+| Z - Primary | **Stun Pistol** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies. |
+| X - Secondary | **Plasma Whip** | +10% (+10% per level) skill damage, +15% (+15% per level) whip reach, +10% (+10% per level) sweet spot damage. |
+| C - Utility | **Summon Lemurian** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Imp** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Child** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Mechanical Spider** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Wisp** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Archer Bug** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Geep** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Clayman** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| C - Utility | **Summon Mushrum** | +15% (+15% per level) summon health and damage, +1 charge every 2 levels. |
+| V - Special | **Heal Beacon**<br>Ancient Scepter: Experimental Beacon | +15% (+15% per level) beacon radius, +1% (+1% per level) max health healed per beacon pulse. |
+
+</details>
 
 <details>
 <summary><strong>Captain</strong></summary>
@@ -100,6 +123,21 @@ Upgrades load only for the mods you have installed. Numbers read the way the gam
 </details>
 
 <details>
+<summary><strong>H.3.L.P.3.R.</strong></summary>
+
+[Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) on Thunderstore.
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **DUSTER FLAK-GUN** | +1 (+1 per level) pellets per shot, +20% (+20% per level) shot range. |
+| Z - Primary | **WRANGLER REBAR-CANNON** | +10% (+10% per level) blast damage, +15% (+15% per level) blast radius. |
+| X - Secondary | **AT-GRENADE** | +10% (+10% per level) grenade damage, +15% (+15% per level) blast radius. |
+| C - Utility | **MORTAR RAIN** | +15% (+15% per level) blast radius, +1 charge every 2 levels. |
+| V - Special | **DISPERSION BLAST**<br>Ancient Scepter: EXTERMINATION BLAST | +10% (+10% per level) blast damage, +15% (+15% per level) blast radius. |
+
+</details>
+
+<details>
 <summary><strong>Hunter</strong></summary>
 
 [Hunter](https://thunderstore.io/c/risk-of-rain-returns/p/ANXvariable/Hunter/) on Thunderstore.
@@ -161,7 +199,7 @@ Upgrades load only for the mods you have installed. Numbers read the way the gam
 <details>
 <summary><strong>Reclaimer</strong></summary>
 
-[Reclaimer](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Reclaimer/) on Thunderstore.
+[Reclaimer](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Reclaimer/) on Thunderstore. [Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) carries a copy of Reclaimer with the same skills: it gets the same upgrades.
 
 | Slot | Skill | Per level |
 |:--:|---|---|
@@ -217,6 +255,23 @@ Upgrades load only for the mods you have installed. Numbers read the way the gam
 | X - Secondary | **Forced Shutdown** | +10% (+10% per level) skill damage, +15% (+15% per level) blast radius. |
 | C - Utility | **24/7 Energy** | +1s (+1s per level) effect duration, +10% (+10% per level) drink effect, +1 charge every 2 levels. |
 | V - Special | **Backup Firewall**<br>Ancient Scepter: Backup Firewall 2.0 | +15% (+15% per level) turret fire rate, +1 charge every 2 levels. |
+
+</details>
+
+<details>
+<summary><strong>Warrior</strong></summary>
+
+[Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) on Thunderstore.
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **HERO SLASH** | +10% (+10% per level) skill damage, +15% (+15% per level) swing size. |
+| X - Secondary | **BLADE WAVE** | +10% (+10% per level) attack damage, +15% (+15% per level) wave size. |
+| X - Secondary | **SPIRIT DAGGER** | +10% (+10% per level) attack damage, +10% (+10% per level) chance to fire twice. |
+| C - Utility | **DANGER DODGE** | +0.2s (+0.2s per level, up to 1s) invulnerability after use, +1 charge every 2 levels. |
+| C - Utility | **WILL O' THE WARRIOR** | -5% (-5% per level) cooldown, +1s (+1s per level) boost duration. |
+| V - Special | **WHIRLWIND SLASH**<br>Ancient Scepter: TORNADOE SLASH | +10% (+10% per level) attack damage, +15% (+15% per level) swing size. |
+| V - Special | **ELECTRO BURST**<br>Ancient Scepter: SPIRITUAL BURST | +10% (+10% per level) blast damage, +15% (+15% per level) blast radius. |
 
 </details>
 
@@ -398,7 +453,7 @@ Six Lose Humanity monsters share their ids with SmoothSpatula's Playable Monster
 </details>
 
 <details>
-<summary><strong>Skills for vanilla survivors</strong> (2)</summary>
+<summary><strong>Skills for vanilla survivors</strong> (3)</summary>
 
 A slot's level stays with the slot: it upgrades whichever of its skills is equipped.
 
@@ -423,6 +478,24 @@ A slot's level stays with the slot: it upgrades whichever of its skills is equip
 | X - Secondary | **Unload** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to stun, +1 charge every 2 levels. |
 | V - Special | **Stealth Hunting**<br>Ancient Scepter: Stealth Stalking | +0.5s (+0.5s per level) invisibility, +5% (+5% per level) damage while invisible. |
 | V - Special | **Spotter: BLAST**<br>Ancient Scepter: Spotter: DETONATE | +15% (+15% per level) blast radius, +10% (+10% per level) blast damage. |
+
+</details>
+
+<details>
+<summary><strong>Scatter, Lash (Bandit), Trenchboom, Ripcord (Enforcer), Blastgun, Flame Support (Engineer), ASSUALT, BOLSTER (HAN-D)</strong></summary>
+
+[Worlds Incursion](https://thunderstore.io/c/risk-of-rain-returns/p/GIC/Worlds_Incursion/) on Thunderstore.
+
+| Slot | Skill | Per level |
+|:--:|---|---|
+| Z - Primary | **Scatter** | +1 (+1 per level) pellets per shot, +10% (+10% per level) chance to pierce enemies. |
+| Z - Primary | **Trenchboom** | +10% (+10% per level) skill damage, +10% (+10% per level) chance to pierce enemies, +1 (+1 per level) pellets per shot in Protect and Serve's stance. |
+| Z - Primary | **Blastgun** | +2 (+2 per level) pellets per shot, +20% (+20% per level) shot range. |
+| Z - Primary | **ASSUALT** | +10% (+10% per level) skill damage, +20% (+20% per level) shot range, +10% (+10% per level) chance to burn twice. |
+| X - Secondary | **Lash** | +10% (+10% per level) skill damage, +15% (+15% per level) whip reach, +10% (+10% per level) chance to stun. |
+| C - Utility | **Flame Support** | -8% (-8% per level) cooldown, -10% (-10% per level, up to -80%) stats lost per use. |
+| C - Utility | **BOLSTER** | -8% (-8% per level) cooldown, +1s (+1s per level) boost duration, +5% (+5% per level) max health as shield while boosted. |
+| V - Special | **Ripcord** | +15% (+15% per level) blast radius, +1s (+1s per level) taunt duration. |
 
 </details>
 
