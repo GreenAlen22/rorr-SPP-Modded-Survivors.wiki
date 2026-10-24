@@ -209,7 +209,13 @@ Upgrades load only for the mods you have installed. Numbers read the way the gam
 | X - Secondary | **Retriever Pistol** | +1 bullet per burst every 2 levels, up to 2, +1 charge every 2 levels. |
 | X - Secondary | **Plasma Blade** | +10% (+10% per level) skill damage, +25% (+25% per level, up to 100%) back-slash damage. |
 | X - Secondary | **Deathmark Grenade** | +1 (+1 per level) enemies the mark passes to on a kill, +1s (+1s per level) mark duration. |
-| C - Utility | **Orbital Assistance** | +15% (+15% per level) orbital strike radius, -8% (-8% per level) orbital strike cooldown. |
+| C - Utility | **Orbital Assistance** | -8% (-8% per level) orbital strike cooldown. |
+| C - Utility | **Precision Strike** | +15% (+15% per level) blast radius. |
+| C - Utility | **Orbital Barrage** | +1 (+1 per level) missiles per strike. |
+| C - Utility | **Gatling Barrage** | +2 (+2 per level) missiles per strike. |
+| C - Utility | **Godsend Strike** | +15% (+15% per level) blast damage. |
+| C - Utility | **Missile Strike** | +25% (+25% per level) blast radius. |
+| C - Utility | **Burst Strike** | +1 missile per strike every 2 levels. |
 | V - Special | **X47 Medi-Stimulant**<br>Ancient Scepter: Beta-Y97 Formula | -5% (-5% per level) cooldown, +5% (+5% per level) max health healed on use. |
 | V - Special | **G3 Adreno-Stimulant**<br>Ancient Scepter: SIGMA-T60 Formula | -5% (-5% per level) cooldown, +1s (+1s per level) effect duration. |
 
